@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Live Academy</title>
+    <link rel="stylesheet" href="./src/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+</head>
+
+<body class="">
+
+    <!-- Header Start -->
+
+    <header class="my-[24px] ">
+        <nav class="container mx-auto flex justify-between items-center px-[15px]">
+            <div class="flex gap-[29px] items-center ">
+                <div>
+                    <img src="./src/img/logo.png" alt="">
+                </div>
+                <ul class="hidden lg:flex gap-[32px]">
+                    <li>
+                        <a href="#!"
+                            class="text-[15px] font=[500] text-[#2F3641] font-medium active:border-b-2 active:border-x-black active:text-black">Asosiy</a>
+                    </li>
+                    <li>
+                        <a href="#!"
+                            class="text-[15px] font=[500] text-[#2F3641] font-medium  active:border-b-2 active:border-x-black active:text-black">Kurslar</a>
+                    </li>
+                    <li>
+                        <a href="#!"
+                            class="text-[15px] font=[500] text-[#2F3641] font-medium  active:border-b-2 active:border-x-black active:text-black">Biz
+                            haqimizda</a>
+                    </li>
+                    <li>
+                        <a href="#!"
+                            class="text-[15px] font=[500] text-[#2F3641] font-medium  active:border-b-2 active:border-x-black active:text-black">Bog’lanish</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="flex items-center gap-[16px]">
+                <a href="">
+                    <i class="fa-solid fa-moon fa-2x"></i>
+                </a>
+                <a href=""
+                    class="bg-[#3B81F4] px-[20px] py-[15px] font-medium text-white text-[15px] font-[500] rounded-[8px]">Kirish</a>
+            </div>
+
+            <!-- Mobile Scren -->
+
+            <div id="hamburger" class="lg:hidden cursor-pointer z-50">
+                <i class="fa-solid fa-bars fa-2x"></i>
+            </div>
+
+            <div id="menu" class="hidden bg-white h-[100vh] absolute inset-0">
+                <ul class="h-full grid place-items-center py-20">
+                    <li>
+                        <a href="#!" id="link"
+                            class="text-[15px] font=[500] text-[#2F3641] font-medium active:border-b-2 active:border-x-black active:text-black">Asosiy</a>
+                    </li>
+                    <li>
+                        <a href="#!" id="link"
+                            class="text-[15px] font=[500] text-[#2F3641] font-medium  active:border-b-2 active:border-x-black active:text-black">Kurslar</a>
+                    </li>
+                    <li>
+                        <a href="#!" id="link"
+                            class="text-[15px] font=[500] text-[#2F3641] font-medium  active:border-b-2 active:border-x-black active:text-black">Biz
+                            haqimizda</a>
+                    </li>
+                    <li>
+                        <a href="#!" id="link"
+                            class="text-[15px] font=[500] text-[#2F3641] font-medium  active:border-b-2 active:border-x-black active:text-black">Bog’lanish</a>
+                    </li>
+                </ul>
+            </div>
+
+
+        </nav>
+
+
+
+        <section id="home" class="mt-[40px] bg-gradient-to-r from-blue-50 via-white to-orange-50 min-h-screen w-full">
+            <div
+                class="container mx-auto flex flex-col gap-y-[32px]  items-center justify-center lg:justify-between lg:flex-row ">
+                <div class="w-2xl flex flex-col items-center lg:justify-start lg:items-start gap-y-[32px]">
+                    <h1
+                        class="font-bold text-[32px] font-[700] not-italic leading-normal text-center lg:text-start lg:text-[60px] w-[382px] lg:w-2xl lg:leading-[72px]">
+                        <span class="bg-gradient-to-r from-purple-600 to-red-600 bg-clip-text text-transparent">Kelajak
+                            kasblarini</span> biz bilan o’rganing!
+                    </h1>
+                    <p
+                        class="font-medium text-[14px] w-[382px] not-italic font=[500] leading-[24px] text-[#464D59] text-center lg:text-start lg:text-[18px] lg:leading-28px lg:w-[624px]">
+                        Tekinga o‘qib, pul ishlashga nima deysiz? Ishonmayapsizmi? Biz buni isbotlaymiz. Hammasi
+                        o‘zingizga bog‘liq.</p>
+                    <a href=""
+                        class="bg-[#3B81F4] w-[200px] text-center py-[16px] text-[#fff] font-medium text-[14px] font-[500] not-italic leading-[145%] rounded-[50px] ">Kurslar
+                        bilan tanishish</a>
+                </div>
+                <div>
+                    <img src="./src/img/home__img.png" alt="" class="w-590px">
+                </div>
+            </div>
+        </section>
+    </header>
+
+    <!-- Header End -->
+
+    <!-- Main Start -->
+
+    <main>
+        <div class="flex flex-col items-center gap-y-[16px] lg:gap-y-[32px]">
+            <h2
+                class="text-[#1C232C] font-inter-bold lg:text-[48px] text-[32px] text-center font-[700] not-italic lg:leading-[60px]">
+                Ommabop kurslar
+            </h2>
+            <p
+                class="text-[#636C79] text-center font-inter-medium lg:text-[20px] text-[14px] leading-[24px] not-italic font-[500] lg:leading-[30px]">
+                Kasbga yo'nalitirilgan praktikumlar yordamida eng tez va samarali yo'llar bilan mutaxassislar qatoriga
+                qo'shiling. Har bir praktikum soha mutaxassislari tomonidan eng zamoaviy o'quv reja asosida tayyorlangan
+            </p>
+        </div>
+
+        <div
+            class="flex lg:justify-center items-center mt-[16px] overflow-hidden gap-x-[12px]  lg:gap-x-[24px] lg:mt-[32px]">
+            <a href="#!"
+                class="border border-[#3B81F4] py-[12px] px-[24px] rounded-[10px] font-iter-medium text-[14px] lg:text-[16px] font-medium not-italic leading-[30px] text-[#3B81F4] active:bg-[#3B81F4] active:text-[#fff]">Barcha
+                kurslar</a>
+            <a href=""
+                class="border border-[#3B81F4] py-[12px] px-[24px] rounded-[10px] font-iter-medium text-[14px] lg:text-[16px] font-medium not-italic leading-[30px] text-[#3B81F4] active:bg-[#3B81F4] active:text-[#fff]">Dizayn</a>
+            <a href="#!"
+                class="border border-[#3B81F4] py-[12px] px-[24px] rounded-[10px] font-iter-medium text-[14px] lg:text-[16px] font-medium not-italic leading-[30px] text-[#3B81F4] active:bg-[#3B81F4] active:text-[#fff]">Frontend</a>
+            <a href=""
+                class="border border-[#3B81F4] py-[12px] px-[24px] rounded-[10px] font-iter-medium text-[16px] font-medium not-italic leading-[30px] text-[#3B81F4] active:bg-[#3B81F4] active:text-[#fff]">Backend</a>
+            <a href="#!"
+                class="border border-[#3B81F4] py-[12px] px-[24px] rounded-[10px] font-iter-medium text-[14px] lg:text-[16px] font-medium not-italic leading-[30px] text-[#3B81F4] active:bg-[#3B81F4] active:text-[#fff]">Mobil</a>
+            <a href="#!"
+                class="border border-[#3B81F4] py-[12px] px-[24px] rounded-[10px] font-iter-medium text-[14px] lg:text-[16px] font-medium not-italic leading-[30px] text-[#3B81F4] active:bg-[#3B81F4] active:text-[#fff]">Full
+                Stack</a>
+            <a href="#!"
+                class="border border-[#3B81F4] py-[12px] px-[24px] rounded-[10px] font-iter-medium text-[14px] lg:text-[16px] font-medium not-italic leading-[30px] text-[#3B81F4] active:bg-[#3B81F4] active:text-[#fff]">Sun’iy
+                intellekt</a>
+            <a href="#!"
+                class="border border-[#3B81F4] py-[12px] px-[24px] rounded-[10px] font-iter-medium text-[14px] lg:text-[16px] font-medium not-italic leading-[30px] text-[#3B81F4] active:bg-[#3B81F4] active:text-[#fff]">Boshqalar</a>
+
+        </div>
+
+        <div class="container mx-auto mt-[32px]">
+            <div class="flex flex-col gap-y-[32px] items-center  lg:flex-row  lg:justify-between lg:gap-x-[33px]">
+                <div class="w-[382px] lg:w-lg">
+                    <div class="relative">
+                        <span
+                            class="font-inter-medium text-[14px] not-italic font-[500] leading-[20px] z-1 absolute m-[20px] px-[20px] py-[8px] bg-[#26BF56] text-white rounded-[24px]">PHP,
+                            Laravel</span>
+                        <img src="./src/img/php.png" alt="" class="bg-red-500 z-0">
+                    </div>
+                    <div class="p-[20px]">
+                        <div class="flex justify-between items-center">
+                            <div class="flex items-center gap-x-[6px]">
+                                <img src="./src/img/user.png" alt="" class="">
+                                <span
+                                    class="font-inter-medium text-[14px] not-italic font-[700] leading-[20px] text-[#000]">Oybek
+                                    Safarov</span>
+                            </div>
+                            <div>
+                                <i class="fa-regular fa-heart"></i>
+                            </div>
+                        </div>
+                        <h3
+                            class="text-[#000] font-inter-bold text-[20px] not-italic font-bold leading-normal mt-[16px]">
+                            PHP, Laravel</h3>
+                        <p
+                            class="font-inter-medium text-[14px] not-italic font-medium leading-[20px] text-[#636C79] mt-[9px]">
+                            SMM sohasini 0 dan o’rganing va faoliyatingizni eng yaxshi kompaniyada olib boring</p>
+                        <div></div>
+                        <div class="mt-[16px] flex flex-col gap-y-[3px]">
+                            <span
+                                class="font-iter-medium text-[14px] not-italic font-[500] leading-[20px] text-[#6B7690]">Kurs
+                                narxi:</span>
+                            <span
+                                class="font-inter-bold text-[20px] not-italic font-[700] leading-normal text-[#000]">250
+                                000 UZS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-[382px] lg:w-lg">
+                    <div class="relative">
+                        <span
+                            class="font-inter-medium text-[14px] not-italic font-[500] leading-[20px] z-1 absolute m-[20px] px-[20px] py-[8px] bg-[#EE46BC] text-white rounded-[24px]">JavaScript,
+                            React.js</span>
+                        <img src="./src/img/javaScript.png" alt="" class="bg-blue-500 z-0">
+                    </div>
+                    <div class="p-[20px]">
+                        <div class="flex justify-between items-center">
+                            <div class="flex items-center gap-x-[6px]">
+                                <img src="./src/img/user.png" alt="" class="">
+                                <span
+                                    class="font-inter-medium text-[14px] not-italic font-[700] leading-[20px] text-[#000]">Oybek
+                                    Safarov</span>
+                            </div>
+                            <div>
+                                <i class="fa-regular fa-heart"></i>
+                            </div>
+                        </div>
+                        <h3
+                            class="text-[#000] font-inter-bold text-[20px] not-italic font-bold leading-normal mt-[16px]">
+                            React.js</h3>
+                        <p
+                            class="font-inter-medium text-[14px] not-italic font-medium leading-[20px] text-[#636C79] mt-[9px]">
+                            SMM sohasini 0 dan o’rganing va faoliyatingizni eng yaxshi kompaniyada olib boring</p>
+                        <div></div>
+                        <div class="mt-[16px] flex flex-col gap-y-[3px]">
+                            <span
+                                class="font-iter-medium text-[14px] not-italic font-[500] leading-[20px] text-[#6B7690]">Kurs
+                                narxi:</span>
+                            <span
+                                class="font-inter-bold text-[20px] not-italic font-[700] leading-normal text-[#000]">250
+                                000 UZS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-[382px] lg:w-lg">
+                    <div class="relative">
+                        <span
+                            class="font-inter-medium text-[14px] not-italic font-[500] leading-[20px] z-1 absolute m-[20px] px-[20px] py-[8px] bg-[#F04438] text-white rounded-[24px]">C++,
+                            Python</span>
+                        <img src="./src/img/php.png" alt="" class="bg-blue-600 z-0">
+                    </div>
+                    <div class="p-[20px]">
+                        <div class="flex justify-between items-center">
+                            <div class="flex items-center gap-x-[6px]">
+                                <img src="./src/img/user.png" alt="" class="">
+                                <span
+                                    class="font-inter-medium text-[14px] not-italic font-[700] leading-[20px] text-[#000]">Oybek
+                                    Safarov</span>
+                            </div>
+                            <div>
+                                <i class="fa-regular fa-heart"></i>
+                            </div>
+                        </div>
+                        <h3
+                            class="text-[#000] font-inter-bold text-[20px] not-italic font-bold leading-normal mt-[16px]">
+                            C++</h3>
+                        <p
+                            class="font-inter-medium text-[14px] not-italic font-medium leading-[20px] text-[#636C79] mt-[9px]">
+                            SMM sohasini 0 dan o’rganing va faoliyatingizni eng yaxshi kompaniyada olib boring</p>
+                        <div></div>
+                        <div class="mt-[16px] flex flex-col gap-y-[3px]">
+                            <span
+                                class="font-iter-medium text-[14px] not-italic font-[500] leading-[20px] text-[#6B7690]">Kurs
+                                narxi:</span>
+                            <span
+                                class="font-inter-bold text-[20px] not-italic font-[700] leading-normal text-[#000]">250
+                                000 UZS</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="flex justify-center mt-[52px]">
+            <a href=""
+                class="bg-[#3B81F4] py-[15px] px-[24px] text-white rounded-[9px] font-inter-medium text-[15px] not-italic font-medium leading-normal">Barcha
+                kurslarni ko’rish</a>
+        </div>
+
+        <div class="container mx-auto flex flex-col gap-y-[23px] mt-[92px]">
+            <h2 class="font-inter-bold text-[36px] not-italic font-[700] leading-[60px] text-[#1C232C]">Bizga qo’shiling
+            </h2>
+            <p class="font-inter-medium text-[15px] not-italic font-medium leading-normal text-[#636C79]">Bizning
+                safimizga nafaqat o’rganuvchi balki yetarkucha tajribangiz bo’lsa mentor sifatida ham qo’shilishingiz
+                mumkin</p>
+        </div>
+
+
+        <div
+            class="container mx-auto flex flex-col gap-y-[32px] lg:flex-row lg:justify-between lg:gap-y-[72px] mt-[43px] ">
+            <div class="lg:w-[624px] w-full flex flex-col gap-y-[16px]">
+                <h3
+                    class="font-inter-bold lg:text-[24px] text-[20px] not-italic font-bold leading-normal text-[#1C232C]">
+                    O’quvchimisiz?</h3>
+                <p class="text-[15px] not-italic font-medium leading-normal text-[#636C79]">Agarda o’quvchi bo’lsangiz
+                    bizning xalqaro darajadagi tajribali mentorlarimizga shogird bo’ling</p>
+                <a href=""
+                    class="text-[15px] not-italic font-medium leading-normal bg-[#3B81F4] py-[15px] px-[24px] rounded-[8px] w-[116px] text-center text-white">Boshlash</a>
+            </div>
+            <div class="lg:w-[624px] w-full flex flex-col gap-y-[16px]">
+                <h3 class="font-inter-bold text-[24px] not-italic font-bold leading-normal text-[#1C232C]">Mentormisiz?
+                </h3>
+                <p class="text-[15px] not-italic font-medium leading-normal text-[#636C79]">Bizning mualliflar
+                    jamoamizga qo’shilib, o’z tajribangizni boshqalar bilan oosn va qulay platforma
+                    orqali ulashing</p>
+                <a href=""
+                    class="text-[15px] not-italic font-medium leading-normal bg-[#3B81F4] py-[15px] px-[24px] rounded-[8px] w-[116px] text-center text-white">Qo’shilish</a>
+            </div>
+        </div>
+
+
+        <div class="bg-[#3B81F4] w-full">
+            <div class="container mx-auto flex flex-col items-center mt-[80px] py-[132px] pb-[132px] gap-y-[24px]">
+                <h2
+                    class="font-inter-bold text-3xl lg:text-5xl font-bold not-italic leading-[60px] text-white text-center px-[15px]">
+                    Istalgan nuqtadan onlayn o’qish imkoniyati</h2>
+                <p class="font-inter-medium font-xl not-italic font-medium leading-[30px] text-white">Biz sizga bu
+                    imkoniyatni taqdim qilamiz</p>
+                <a href=""
+                    class="bg-white py-[15px] px-[24px] rounded-lg text-base not-italic font-medium leading-normal text-[#1C232C]">Ro’yxatdan
+                    o’tish</a>
+            </div>
+        </div>
+
+
+        <div class="flex flex-col items-center py-[60px] gap-y-[32px]">
+            <h2 class="font-inter-bold lg:text-5xl not-italic font-bold leading-[68px] text-[#1C232C]">Tajribali
+                Mentorlar</h2>
+            <p class="font-inter-medium lg:text-[18px] not-italic font-medium leading-[30px] text-[#636C79]">Barcha
+                kurslarimiz tajribali mentorlar tomonidan tayyorlangan</p>
+        </div>
+
+        <div
+            class="container mx-auto relative w-64 h-80 group overflow-hidden rounded-2xl shadow-lg owl-carousel px-[15px]">
+
+            <div>
+                <img src="./src/img/image.png" alt="UI/UX Dizayner"
+                    class=" object-cover hover:scale-110 duration-500 w-[405px] h-full">
+
+                <div
+                    class="absolute inset-0 bg-black/70 opacity-0 hover:opacity-100 flex flex-col justify-end px-[20px] py-[32px] transition-all duration-500 h-full">
+                    <h2 class="text-white text-xl font-semibold">Istamov Xurshid</h2>
+                    <p class="text-gray-300 text-sm mb-3">UI/UX Dizayner</p>
+                    <div class="flex gap-3">
+                        <a href="#" class="text-white hover:text-blue-400"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-white hover:text-sky-400"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white hover:text-pink-500"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white hover:text-blue-600"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <img src="./src/img/image1.png" alt="UI/UX Dizayner"
+                    class="object-cover hover:scale-110 duration-500 w-[405px] h-full">
+
+                <div
+                    class="absolute inset-0 bg-black/70 opacity-0 hover:opacity-100 flex flex-col justify-end px-[20px] py-[32px] transition-all duration-500 ">
+                    <h2 class="text-white text-xl font-semibold">Istamov Xurshid</h2>
+                    <p class="text-gray-300 text-sm mb-3">UI/UX Dizayner</p>
+                    <div class="flex gap-3">
+                        <a href="#" class="text-white hover:text-blue-400"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-white hover:text-sky-400"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white hover:text-pink-500"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white hover:text-blue-600"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <img src="./src/img/image2.png" alt="UI/UX Dizayner"
+                    class="w-[405px] h-full object-cover hover:scale-110 duration-500">
+
+                <div
+                    class="absolute inset-0 bg-black/70 opacity-0 hover:opacity-100 flex flex-col justify-end px-[20px] py-[32px] transition-all duration-500 ">
+                    <h2 class="text-white text-xl font-semibold">Istamov Xurshid</h2>
+                    <p class="text-gray-300 text-sm mb-3">UI/UX Dizayner</p>
+                    <div class="flex gap-3">
+                        <a href="#" class="text-white hover:text-blue-400"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-white hover:text-sky-400"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white hover:text-pink-500"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white hover:text-blue-600"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <img src="./src/img/image.png" alt="UI/UX Dizayner"
+                    class="w-[405px] h-full object-cover hover:scale-110 duration-500">
+
+                <div
+                    class="absolute inset-0 bg-black/70 opacity-0 hover:opacity-100 flex flex-col justify-end px-[20px] py-[32px] transition-all duration-500 h-full">
+                    <h2 class="text-white text-xl font-semibold">Istamov Xurshid</h2>
+                    <p class="text-gray-300 text-sm mb-3">UI/UX Dizayner</p>
+                    <div class="flex gap-3">
+                        <a href="#" class="text-white hover:text-blue-400"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-white hover:text-sky-400"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white hover:text-pink-500"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white hover:text-blue-600"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+        <section class="mt-[120px]">
+            <div class="flex flex-col items-center">
+                <h2 class="font-inter-bold text-5xl not-italic font-bold leading-[60px] text-[#1C232C]">Izohlar</h2>
+                <p class="font-inter-medium text-[20px] not-italic font-medium leading-[30px] text-[#636C79]">
+                    O’quvchilarimiz tomonidan qoldirilgan izohlar</p>
+            </div>
+
+            <div class="container mx-auto flex justify-center gap-x-[32px] mt-[60px]">
+                <div
+                    class="flex flex-col gap-y-[43px] px-[32px] py-[32px] border border-[#E0E3E6] rounded-[6px] inset-shadow">
+                    <i class="fas fa-quote-left fa-3x text-[#FD8508]"></i>
+                    <p class="text-black text-base not-italic font-medium leading-[32px]">Lorem ipsum dolor sit amet
+                        consectetur. Sit in eget posuere facilisis elementum. Est semper aenean erat est etiam sit.
+                        Auctor risus semper ultrices eleifend vel at. Pharetra turpis fames cursus sit in faucibus.</p>
+                    <div>
+                        <h3 class="text-black text-[28px] not-italic font-bold leading-[32px] ">Xurshid Istamov</h3>
+                        <span class="text-[#636C79] text-sm not-italic font-medium leading-normal">Frontend kursi
+                            o’quvchisi</span>
+                    </div>
+                </div>
+                <div
+                    class="flex flex-col gap-y-[43px] px-[32px] py-[32px]  border border-[#E0E3E6] rounded-[6px] inset-shadow">
+                    <i class="fas fa-quote-left fa-3x text-[#FD8508]"></i>
+                    <p class="text-black text-base not-italic font-medium leading-[32px]">Lorem ipsum dolor sit amet
+                        consectetur. Sit in eget posuere facilisis elementum. Est semper aenean erat est etiam sit.
+                        Auctor risus semper ultrices eleifend vel at. Pharetra turpis fames cursus sit in faucibus.</p>
+                    <div>
+                        <h3 class="text-black text-[28px] not-italic font-bold leading-[32px] ">Xurshid Istamov</h3>
+                        <span class="text-[#636C79] text-sm not-italic font-medium leading-normal">Frontend kursi
+                            o’quvchisi</span>
+                    </div>
+                </div>
+                <div
+                    class="flex flex-col gap-y-[43px] px-[32px] py-[32px]  border border-[#E0E3E6] rounded-[6px] inset-shadow">
+                    <i class="fas fa-quote-left fa-3x text-[#FD8508]"></i>
+                    <p class="text-black text-base not-italic font-medium leading-[32px]">Lorem ipsum dolor sit amet
+                        consectetur. Sit in eget posuere facilisis elementum. Est semper aenean erat est etiam sit.
+                        Auctor risus semper ultrices eleifend vel at. Pharetra turpis fames cursus sit in faucibus.</p>
+                    <div>
+                        <h3 class="text-black text-[28px] not-italic font-bold leading-[32px] ">Xurshid Istamov</h3>
+                        <span class="text-[#636C79] text-sm not-italic font-medium leading-normal">Frontend kursi
+                            o’quvchisi</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Main End -->
+
+
+    <!-- footer start -->
+
+    <footer class="flex flex-col items-center mt-[126px] gap-y-[48px]">
+        <div>
+            <img src="./src/img/logo2.png" alt="">
+        </div>
+
+        <div class="flex flex-col items-center gap-y-[16px]">
+            <h2 class="text-[#101828] text-3xl not-italic font-semibold leading-[38px]">Biz bilan muvaffaqiyatga erishing</h2>
+            <span class="text-[#475467] text-[20px] not-italic font-normal leading-[20px]">Eng kuchlilar biz bilan qoladi!</span>
+        </div>
+
+        <div class="flex gap-x-[32px]">
+            <a href="" class="flex gap-x-8px items-center text-[#667085] text-base not-italic font-medium leading-[24px]">
+                <i class="far fa-play-circle"></i>
+                Intro video
+            </a>
+            <a href="" class="bg-[#3B81F4] py-[12px] px-[20px] rounded-[8px] text-base not-italic font-medium leading-[24px] text-white">Bog’lanish</a>
+        </div>
+
+    </footer>
+
+    <!-- footer end -->
+
+
+
+    <div class="container mx-auto mt-[64px] flex justify-between pb-[48px]">
+        <div>
+            <span class="text-[#667085] text-base not-italic font-normal leading-[24px]">© 2024. Barcha huquqlar himoyalangan</span>
+        </div>
+       <div class="flex gap-x-[16px]">
+         <span class="text-[#667085] text-base not-italic font-normal leading-[24px]">Terminlar</span>
+          <span class="text-[#667085] text-base not-italic font-normal leading-[24px]">Xavfsizlik</span>
+       </div>
+    </div>
+
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script src="./script.js"></script>
+</body>
+
+</html>
